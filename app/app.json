@@ -22,7 +22,7 @@
     },
     "android": {
       "package": "com.pkhokhali.quizquest",
-      "versionCode": 41,
+      "versionCode": 43,
       "blockedPermissions": [
         "android.permission.CAMERA"
       ],
